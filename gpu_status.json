@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-01T01:33:05.758482+00:00",
+  "updated_utc": "2026-12-01T01:34:22.570876+00:00",
   "servers": {
     "axis0": {
       "status": "ok",
@@ -48,8 +48,8 @@
           "source": "/dev/nvme0n1p2",
           "mount": "/",
           "size_bytes": 75149131776,
-          "used_bytes": 34540355584,
-          "avail_bytes": 36765229056,
+          "used_bytes": 34540523520,
+          "avail_bytes": 36765061120,
           "use_percent": "49%",
           "fs_type": "ext4"
         }
@@ -113,8 +113,8 @@
           "source": "/dev/mapper/vg0-home",
           "mount": "/home",
           "size_bytes": 155826298880,
-          "used_bytes": 127027470336,
-          "avail_bytes": 20808679424,
+          "used_bytes": 127027474432,
+          "avail_bytes": 20808675328,
           "use_percent": "86%",
           "fs_type": "ext4"
         },
@@ -122,8 +122,8 @@
           "source": "/dev/mapper/vg0-root",
           "mount": "/",
           "size_bytes": 67049664512,
-          "used_bytes": 37711855616,
-          "avail_bytes": 25885061120,
+          "used_bytes": 37712175104,
+          "avail_bytes": 25884741632,
           "use_percent": "60%",
           "fs_type": "ext4"
         }
@@ -238,21 +238,35 @@
           "index": "6",
           "uuid": "GPU-8414cfa7-2c64-d356-2b38-e1cc2cb7d463",
           "name": "NVIDIA H100 80GB HBM3",
-          "used_mib": 0,
+          "used_mib": 29145,
           "total_mib": 81559,
           "util_percent": 0,
-          "state": "free",
-          "processes": []
+          "state": "mid",
+          "processes": [
+            {
+              "pid": "942434",
+              "user": "manikm",
+              "name": "VLLM::EngineCore",
+              "used_mib": 29136
+            }
+          ]
         },
         {
           "index": "7",
           "uuid": "GPU-c3e858c3-04bb-b607-4d99-98502d0bfef5",
           "name": "NVIDIA H100 80GB HBM3",
-          "used_mib": 0,
+          "used_mib": 34961,
           "total_mib": 81559,
-          "util_percent": 0,
-          "state": "free",
-          "processes": []
+          "util_percent": 6,
+          "state": "mid",
+          "processes": [
+            {
+              "pid": "942505",
+              "user": "manikm",
+              "name": "VLLM::EngineCore",
+              "used_mib": 34952
+            }
+          ]
         }
       ],
       "storage": [
@@ -269,8 +283,8 @@
           "source": "/dev/md0p1",
           "mount": "/home",
           "size_bytes": 11429865578496,
-          "used_bytes": 5740311834624,
-          "avail_bytes": 5113444020224,
+          "used_bytes": 5740311891968,
+          "avail_bytes": 5113443962880,
           "use_percent": "53%",
           "fs_type": "ext4"
         },
@@ -278,8 +292,8 @@
           "source": "/dev/nvme4n1p3",
           "mount": "/",
           "size_bytes": 134145380352,
-          "used_bytes": 34608467968,
-          "avail_bytes": 92648189952,
+          "used_bytes": 34608902144,
+          "avail_bytes": 92647755776,
           "use_percent": "28%",
           "fs_type": "ext4"
         }
@@ -363,36 +377,36 @@
         {
           "source": "h100-litjan2024/azamm",
           "mount": "/home/azamm",
-          "size_bytes": 8699852488704,
+          "size_bytes": 8699852619776,
           "used_bytes": 2774065479680,
-          "avail_bytes": 5925787009024,
+          "avail_bytes": 5925787140096,
           "use_percent": "32%",
           "fs_type": "zfs"
         },
         {
           "source": "h100-litjan2024/islamm11",
           "mount": "/home/islamm11",
-          "size_bytes": 6752842022912,
+          "size_bytes": 6752842153984,
           "used_bytes": 827055013888,
-          "avail_bytes": 5925787009024,
+          "avail_bytes": 5925787140096,
           "use_percent": "13%",
           "fs_type": "zfs"
         },
         {
           "source": "h100-litjan2024/manikm",
           "mount": "/home/manikm",
-          "size_bytes": 6469769625600,
+          "size_bytes": 6469769756672,
           "used_bytes": 543982616576,
-          "avail_bytes": 5925787009024,
+          "avail_bytes": 5925787140096,
           "use_percent": "9%",
           "fs_type": "zfs"
         },
         {
           "source": "h100-litjan2024/liangy15",
           "mount": "/home/liangy15",
-          "size_bytes": 6405140119552,
+          "size_bytes": 6405140250624,
           "used_bytes": 479353110528,
-          "avail_bytes": 5925787009024,
+          "avail_bytes": 5925787140096,
           "use_percent": "8%",
           "fs_type": "zfs"
         }
@@ -447,8 +461,8 @@
           "source": "/dev/sda2",
           "mount": "/data",
           "size_bytes": 15670141526016,
-          "used_bytes": 14438283468800,
-          "avail_bytes": 442104225792,
+          "used_bytes": 14438283481088,
+          "avail_bytes": 442104213504,
           "use_percent": "98%",
           "fs_type": "ext4"
         },
@@ -456,7 +470,7 @@
           "source": "/dev/sdb3",
           "mount": "/",
           "size_bytes": 469900591104,
-          "used_bytes": 446536224768,
+          "used_bytes": 446544674816,
           "avail_bytes": 0,
           "use_percent": "100%",
           "fs_type": "ext4"
