@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-02T21:24:49.845997+00:00",
+  "updated_utc": "2026-12-02T21:26:15.755498+00:00",
   "servers": {
     "axis0": {
       "status": "ok",
@@ -10,7 +10,7 @@
           "name": "NVIDIA TITAN RTX",
           "used_mib": 368,
           "total_mib": 24576,
-          "util_percent": 24,
+          "util_percent": 18,
           "state": "free",
           "processes": [
             {
@@ -39,7 +39,35 @@
           ]
         }
       ],
-      "storage": []
+      "storage": [
+        {
+          "source": "/dev/sdb1",
+          "mount": "/data",
+          "size_bytes": 19920462254080,
+          "used_bytes": 19215024680960,
+          "avail_bytes": 505409552384,
+          "use_percent": "98%",
+          "fs_type": "ext4"
+        },
+        {
+          "source": "/dev/nvme0n1p6",
+          "mount": "/home",
+          "size_bytes": 155350278144,
+          "used_bytes": 33363378176,
+          "avail_bytes": 114020974592,
+          "use_percent": "23%",
+          "fs_type": "ext4"
+        },
+        {
+          "source": "/dev/nvme0n1p2",
+          "mount": "/",
+          "size_bytes": 75149131776,
+          "used_bytes": 34565300224,
+          "avail_bytes": 36740284416,
+          "use_percent": "49%",
+          "fs_type": "ext4"
+        }
+      ]
     },
     "axis1": {
       "status": "ok",
@@ -108,8 +136,8 @@
           "source": "/dev/mapper/vg0-root",
           "mount": "/",
           "size_bytes": 67049664512,
-          "used_bytes": 37815181312,
-          "avail_bytes": 25781735424,
+          "used_bytes": 37815463936,
+          "avail_bytes": 25781452800,
           "use_percent": "60%",
           "fs_type": "ext4"
         }
@@ -264,8 +292,8 @@
           "source": "/dev/nvme4n1p3",
           "mount": "/",
           "size_bytes": 134145380352,
-          "used_bytes": 34933604352,
-          "avail_bytes": 92323053568,
+          "used_bytes": 34934026240,
+          "avail_bytes": 92322631680,
           "use_percent": "28%",
           "fs_type": "ext4"
         }
@@ -433,8 +461,8 @@
           "source": "/dev/sda2",
           "mount": "/data",
           "size_bytes": 15670141526016,
-          "used_bytes": 14438277136384,
-          "avail_bytes": 442110558208,
+          "used_bytes": 14438277148672,
+          "avail_bytes": 442110545920,
           "use_percent": "98%",
           "fs_type": "ext4"
         },
@@ -442,7 +470,7 @@
           "source": "/dev/sdb3",
           "mount": "/",
           "size_bytes": 469900591104,
-          "used_bytes": 446636306432,
+          "used_bytes": 446636367872,
           "avail_bytes": 0,
           "use_percent": "100%",
           "fs_type": "ext4"
