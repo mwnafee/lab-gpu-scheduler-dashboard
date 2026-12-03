@@ -1,10 +1,91 @@
 {
-  "updated_utc": "2026-12-03T21:24:00.338764+00:00",
+  "updated_utc": "2026-12-03T21:25:32.891618+00:00",
   "servers": {
     "axis0": {
-      "status": "unreachable",
-      "gpus": [],
-      "storage": []
+      "status": "ok",
+      "gpus": [
+        {
+          "index": "0",
+          "uuid": "GPU-5edd8cf7-a71e-4a7f-77be-8a5673dbb2f0",
+          "name": "NVIDIA TITAN RTX",
+          "used_mib": 3120,
+          "total_mib": 24576,
+          "util_percent": 51,
+          "state": "mid",
+          "processes": [
+            {
+              "pid": "1756715",
+              "user": "azamm",
+              "name": "/home/azamm/miniconda3/envs/lh/bin/python",
+              "used_mib": 3116
+            }
+          ]
+        },
+        {
+          "index": "1",
+          "uuid": "GPU-442af73e-8628-b195-83b2-7506add343dc",
+          "name": "NVIDIA TITAN RTX",
+          "used_mib": 8384,
+          "total_mib": 24576,
+          "util_percent": 99,
+          "state": "mid",
+          "processes": [
+            {
+              "pid": "1811968",
+              "user": "azamm",
+              "name": "/home/azamm/miniconda3/envs/lh/bin/python",
+              "used_mib": 230
+            },
+            {
+              "pid": "1811967",
+              "user": "azamm",
+              "name": "/home/azamm/miniconda3/envs/lh/bin/python",
+              "used_mib": 230
+            },
+            {
+              "pid": "1820228",
+              "user": "azamm",
+              "name": "/home/azamm/miniconda3/envs/lh/bin/python",
+              "used_mib": 3960
+            },
+            {
+              "pid": "1820229",
+              "user": "azamm",
+              "name": "/home/azamm/miniconda3/envs/lh/bin/python",
+              "used_mib": 3960
+            }
+          ]
+        }
+      ],
+      "storage": [
+        {
+          "source": "/dev/sdb1",
+          "mount": "/data",
+          "size_bytes": 19920462254080,
+          "used_bytes": 19215024680960,
+          "avail_bytes": 505409552384,
+          "use_percent": "98%",
+          "fs_type": "ext4"
+        },
+        {
+          "source": "/dev/nvme0n1p6",
+          "mount": "/home",
+          "size_bytes": 155350278144,
+          "used_bytes": 33454145536,
+          "avail_bytes": 113930207232,
+          "use_percent": "23%",
+          "fs_type": "ext4"
+        },
+        {
+          "source": "/dev/nvme0n1p2",
+          "mount": "/",
+          "size_bytes": 75149131776,
+          "used_bytes": 34566250496,
+          "avail_bytes": 36739334144,
+          "use_percent": "49%",
+          "fs_type": "ext4"
+        }
+      ]
     },
     "axis1": {
       "status": "ok",
@@ -73,8 +154,8 @@
           "source": "/dev/mapper/vg0-root",
           "mount": "/",
           "size_bytes": 67049664512,
-          "used_bytes": 37722865664,
-          "avail_bytes": 25874051072,
+          "used_bytes": 37723361280,
+          "avail_bytes": 25873555456,
           "use_percent": "60%",
           "fs_type": "ext4"
         }
@@ -220,8 +301,8 @@
           "source": "/dev/md0p1",
           "mount": "/home",
           "size_bytes": 11429865578496,
-          "used_bytes": 5750751133696,
-          "avail_bytes": 5103004721152,
+          "used_bytes": 5750751141888,
+          "avail_bytes": 5103004712960,
           "use_percent": "53%",
           "fs_type": "ext4"
         },
@@ -229,8 +310,8 @@
           "source": "/dev/nvme4n1p3",
           "mount": "/",
           "size_bytes": 134145380352,
-          "used_bytes": 34991046656,
-          "avail_bytes": 92265611264,
+          "used_bytes": 34991456256,
+          "avail_bytes": 92265201664,
           "use_percent": "28%",
           "fs_type": "ext4"
         }
@@ -392,8 +473,8 @@
           "source": "/dev/sda2",
           "mount": "/data",
           "size_bytes": 15670141526016,
-          "used_bytes": 14438265577472,
-          "avail_bytes": 442122117120,
+          "used_bytes": 14438265589760,
+          "avail_bytes": 442122104832,
           "use_percent": "98%",
           "fs_type": "ext4"
         },
@@ -401,7 +482,7 @@
           "source": "/dev/sdb3",
           "mount": "/",
           "size_bytes": 469900591104,
-          "used_bytes": 447113703424,
+          "used_bytes": 447113777152,
           "avail_bytes": 0,
           "use_percent": "100%",
           "fs_type": "ext4"
