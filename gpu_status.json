@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-04T04:51:17.768204+00:00",
+  "updated_utc": "2026-12-04T04:52:38.126810+00:00",
   "servers": {
     "axis0": {
       "status": "ok",
@@ -86,8 +86,8 @@
           "source": "/dev/nvme0n1p2",
           "mount": "/",
           "size_bytes": 75149131776,
-          "used_bytes": 34562621440,
-          "avail_bytes": 36742963200,
+          "used_bytes": 34562924544,
+          "avail_bytes": 36742660096,
           "use_percent": "49%",
           "fs_type": "ext4"
         }
@@ -151,8 +151,8 @@
           "source": "/dev/mapper/vg0-home",
           "mount": "/home",
           "size_bytes": 155826298880,
-          "used_bytes": 128961159168,
-          "avail_bytes": 18874990592,
+          "used_bytes": 128961163264,
+          "avail_bytes": 18874986496,
           "use_percent": "88%",
           "fs_type": "ext4"
         },
@@ -160,8 +160,8 @@
           "source": "/dev/mapper/vg0-root",
           "mount": "/",
           "size_bytes": 67049664512,
-          "used_bytes": 37727891456,
-          "avail_bytes": 25869025280,
+          "used_bytes": 37728428032,
+          "avail_bytes": 25868488704,
           "use_percent": "60%",
           "fs_type": "ext4"
         }
@@ -276,21 +276,41 @@
           "index": "6",
           "uuid": "GPU-8414cfa7-2c64-d356-2b38-e1cc2cb7d463",
           "name": "NVIDIA H100 80GB HBM3",
-          "used_mib": 0,
+          "used_mib": 747,
           "total_mib": 81559,
           "util_percent": 0,
           "state": "free",
-          "processes": []
+          "processes": [
+            {
+              "pid": "3250814",
+              "user": "islamm11",
+              "name": "../.venv-train/bin/python",
+              "used_mib": 738
+            }
+          ]
         },
         {
           "index": "7",
           "uuid": "GPU-c3e858c3-04bb-b607-4d99-98502d0bfef5",
           "name": "NVIDIA H100 80GB HBM3",
-          "used_mib": 0,
+          "used_mib": 1587,
           "total_mib": 81559,
-          "util_percent": 0,
+          "util_percent": 10,
           "state": "free",
-          "processes": []
+          "processes": [
+            {
+              "pid": "3250815",
+              "user": "islamm11",
+              "name": "../.venv-train/bin/python",
+              "used_mib": 834
+            },
+            {
+              "pid": "3250816",
+              "user": "islamm11",
+              "name": "../.venv-train/bin/python",
+              "used_mib": 738
+            }
+          ]
         }
       ],
       "storage": [
@@ -307,8 +327,8 @@
           "source": "/dev/md0p1",
           "mount": "/home",
           "size_bytes": 11429865578496,
-          "used_bytes": 5750759145472,
-          "avail_bytes": 5102996709376,
+          "used_bytes": 5750759174144,
+          "avail_bytes": 5102996680704,
           "use_percent": "53%",
           "fs_type": "ext4"
         },
@@ -316,8 +336,8 @@
           "source": "/dev/nvme4n1p3",
           "mount": "/",
           "size_bytes": 134145380352,
-          "used_bytes": 34959441920,
-          "avail_bytes": 92297216000,
+          "used_bytes": 34959933440,
+          "avail_bytes": 92296724480,
           "use_percent": "28%",
           "fs_type": "ext4"
         }
@@ -479,8 +499,8 @@
           "source": "/dev/sda2",
           "mount": "/data",
           "size_bytes": 15670141526016,
-          "used_bytes": 14438269956096,
-          "avail_bytes": 442117738496,
+          "used_bytes": 14438269968384,
+          "avail_bytes": 442117726208,
           "use_percent": "98%",
           "fs_type": "ext4"
         },
@@ -488,7 +508,7 @@
           "source": "/dev/sdb3",
           "mount": "/",
           "size_bytes": 469900591104,
-          "used_bytes": 447192281088,
+          "used_bytes": 447192387584,
           "avail_bytes": 0,
           "use_percent": "100%",
           "fs_type": "ext4"
