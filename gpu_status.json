@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-05T06:18:11.089467+00:00",
+  "updated_utc": "2026-12-05T06:19:27.987813+00:00",
   "servers": {
     "axis0": {
       "status": "ok",
@@ -48,8 +48,8 @@
           "source": "/dev/nvme0n1p2",
           "mount": "/",
           "size_bytes": 75149131776,
-          "used_bytes": 34575257600,
-          "avail_bytes": 36730327040,
+          "used_bytes": 34575466496,
+          "avail_bytes": 36730118144,
           "use_percent": "49%",
           "fs_type": "ext4"
         }
@@ -122,8 +122,8 @@
           "source": "/dev/mapper/vg0-root",
           "mount": "/",
           "size_bytes": 67049664512,
-          "used_bytes": 37918683136,
-          "avail_bytes": 25678233600,
+          "used_bytes": 37918978048,
+          "avail_bytes": 25677938688,
           "use_percent": "60%",
           "fs_type": "ext4"
         }
@@ -240,7 +240,7 @@
           "name": "NVIDIA H100 80GB HBM3",
           "used_mib": 8173,
           "total_mib": 81559,
-          "util_percent": 13,
+          "util_percent": 14,
           "state": "mid",
           "processes": [
             {
@@ -285,8 +285,8 @@
           "source": "/dev/nvme4n1p3",
           "mount": "/",
           "size_bytes": 134145380352,
-          "used_bytes": 35105718272,
-          "avail_bytes": 92150939648,
+          "used_bytes": 35106050048,
+          "avail_bytes": 92150607872,
           "use_percent": "28%",
           "fs_type": "ext4"
         }
@@ -364,36 +364,36 @@
         {
           "source": "h100-litjan2024/azamm",
           "mount": "/home/azamm",
-          "size_bytes": 8691979124736,
+          "size_bytes": 8691978993664,
           "used_bytes": 2775229792256,
-          "avail_bytes": 5916749332480,
+          "avail_bytes": 5916749201408,
           "use_percent": "32%",
           "fs_type": "zfs"
         },
         {
           "source": "h100-litjan2024/islamm11",
           "mount": "/home/islamm11",
-          "size_bytes": 6745913556992,
+          "size_bytes": 6745913425920,
           "used_bytes": 829164224512,
-          "avail_bytes": 5916749332480,
+          "avail_bytes": 5916749201408,
           "use_percent": "13%",
           "fs_type": "zfs"
         },
         {
           "source": "h100-litjan2024/manikm",
           "mount": "/home/manikm",
-          "size_bytes": 6466489810944,
+          "size_bytes": 6466489679872,
           "used_bytes": 549740478464,
-          "avail_bytes": 5916749332480,
+          "avail_bytes": 5916749201408,
           "use_percent": "9%",
           "fs_type": "zfs"
         },
         {
           "source": "h100-litjan2024/liangy15",
           "mount": "/home/liangy15",
-          "size_bytes": 6396102443008,
+          "size_bytes": 6396102311936,
           "used_bytes": 479353110528,
-          "avail_bytes": 5916749332480,
+          "avail_bytes": 5916749201408,
           "use_percent": "8%",
           "fs_type": "zfs"
         }
@@ -406,11 +406,18 @@
           "index": "0",
           "uuid": "GPU-1448095e-7137-c882-a1ae-ae3b0f6ebb0a",
           "name": "NVIDIA GeForce GTX 1080 Ti",
-          "used_mib": 3,
+          "used_mib": 345,
           "total_mib": 11264,
-          "util_percent": 0,
+          "util_percent": 96,
           "state": "free",
-          "processes": []
+          "processes": [
+            {
+              "pid": "3291778",
+              "user": "islamm11",
+              "name": ".venv/bin/python",
+              "used_mib": 340
+            }
+          ]
         },
         {
           "index": "1",
@@ -448,8 +455,8 @@
           "source": "/dev/sda2",
           "mount": "/data",
           "size_bytes": 15670141526016,
-          "used_bytes": 14438284824576,
-          "avail_bytes": 442102870016,
+          "used_bytes": 14438284849152,
+          "avail_bytes": 442102845440,
           "use_percent": "98%",
           "fs_type": "ext4"
         },
@@ -457,7 +464,7 @@
           "source": "/dev/sdb3",
           "mount": "/",
           "size_bytes": 469900591104,
-          "used_bytes": 447180107776,
+          "used_bytes": 447180173312,
           "avail_bytes": 0,
           "use_percent": "100%",
           "fs_type": "ext4"
