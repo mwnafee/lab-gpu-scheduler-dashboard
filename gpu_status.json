@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-08T04:15:39.780206+00:00",
+  "updated_utc": "2026-12-08T04:16:54.760886+00:00",
   "servers": {
     "axis0": {
       "status": "ok",
@@ -48,8 +48,8 @@
           "source": "/dev/nvme0n1p2",
           "mount": "/",
           "size_bytes": 75149131776,
-          "used_bytes": 34571616256,
-          "avail_bytes": 36733968384,
+          "used_bytes": 34561101824,
+          "avail_bytes": 36744482816,
           "use_percent": "49%",
           "fs_type": "ext4"
         }
@@ -122,8 +122,8 @@
           "source": "/dev/mapper/vg0-root",
           "mount": "/",
           "size_bytes": 67049664512,
-          "used_bytes": 37855940608,
-          "avail_bytes": 25740976128,
+          "used_bytes": 37856227328,
+          "avail_bytes": 25740689408,
           "use_percent": "60%",
           "fs_type": "ext4"
         }
@@ -140,14 +140,7 @@
           "total_mib": 81559,
           "util_percent": 0,
           "state": "busy",
-          "processes": [
-            {
-              "pid": "53721",
-              "user": "manikm",
-              "name": "VLLM::Worker_PP0_TP0",
-              "used_mib": 76514
-            }
-          ]
+          "processes": []
         },
         {
           "index": "1",
@@ -157,14 +150,7 @@
           "total_mib": 81559,
           "util_percent": 0,
           "state": "busy",
-          "processes": [
-            {
-              "pid": "53722",
-              "user": "manikm",
-              "name": "VLLM::Worker_PP0_TP1",
-              "used_mib": 76514
-            }
-          ]
+          "processes": []
         },
         {
           "index": "2",
@@ -174,14 +160,7 @@
           "total_mib": 81559,
           "util_percent": 0,
           "state": "busy",
-          "processes": [
-            {
-              "pid": "53723",
-              "user": "manikm",
-              "name": "VLLM::Worker_PP1_TP0",
-              "used_mib": 77202
-            }
-          ]
+          "processes": []
         },
         {
           "index": "3",
@@ -191,14 +170,7 @@
           "total_mib": 81559,
           "util_percent": 0,
           "state": "busy",
-          "processes": [
-            {
-              "pid": "53724",
-              "user": "manikm",
-              "name": "VLLM::Worker_PP1_TP1",
-              "used_mib": 77202
-            }
-          ]
+          "processes": []
         },
         {
           "index": "4",
@@ -208,14 +180,7 @@
           "total_mib": 81559,
           "util_percent": 0,
           "state": "busy",
-          "processes": [
-            {
-              "pid": "53725",
-              "user": "manikm",
-              "name": "VLLM::Worker_PP2_TP0",
-              "used_mib": 77332
-            }
-          ]
+          "processes": []
         },
         {
           "index": "5",
@@ -225,14 +190,7 @@
           "total_mib": 81559,
           "util_percent": 0,
           "state": "busy",
-          "processes": [
-            {
-              "pid": "53726",
-              "user": "manikm",
-              "name": "VLLM::Worker_PP2_TP1",
-              "used_mib": 77332
-            }
-          ]
+          "processes": []
         },
         {
           "index": "6",
@@ -252,14 +210,7 @@
           "total_mib": 81559,
           "util_percent": 100,
           "state": "busy",
-          "processes": [
-            {
-              "pid": "2891907",
-              "user": "manikm",
-              "name": "VLLM::EngineCore",
-              "used_mib": 79064
-            }
-          ]
+          "processes": []
         }
       ],
       "storage": [
@@ -285,95 +236,17 @@
           "source": "/dev/nvme4n1p3",
           "mount": "/",
           "size_bytes": 134145380352,
-          "used_bytes": 34949144576,
-          "avail_bytes": 92307513344,
+          "used_bytes": 34949640192,
+          "avail_bytes": 92307017728,
           "use_percent": "28%",
           "fs_type": "ext4"
         }
       ]
     },
     "h100-litjan2024": {
-      "status": "ok",
-      "gpus": [
-        {
-          "index": "0",
-          "uuid": "GPU-51f4c93c-f581-bc5d-b66f-4bb8a664c3e7",
-          "name": "NVIDIA H100 PCIe",
-          "used_mib": 61441,
-          "total_mib": 81559,
-          "util_percent": 0,
-          "state": "mid",
-          "processes": [
-            {
-              "pid": "501998",
-              "user": "islamm11",
-              "name": "VLLM::Worker_TP0",
-              "used_mib": 61430
-            }
-          ]
-        },
-        {
-          "index": "1",
-          "uuid": "GPU-cbf8c219-f716-c2e7-0fa0-943605bdd357",
-          "name": "NVIDIA H100 PCIe",
-          "used_mib": 66823,
-          "total_mib": 81559,
-          "util_percent": 0,
-          "state": "busy",
-          "processes": [
-            {
-              "pid": "501999",
-              "user": "islamm11",
-              "name": "VLLM::Worker_TP1",
-              "used_mib": 61166
-            },
-            {
-              "pid": "500636",
-              "user": "islamm11",
-              "name": "/home/islamm11/anaconda3/envs/mimic_tts/bin/python",
-              "used_mib": 5640
-            }
-          ]
-        }
-      ],
-      "storage": [
-        {
-          "source": "h100-litjan2024/azamm",
-          "mount": "/home/azamm",
-          "size_bytes": 8691075776512,
-          "used_bytes": 2775229792256,
-          "avail_bytes": 5915845984256,
-          "use_percent": "32%",
-          "fs_type": "zfs"
-        },
-        {
-          "source": "h100-litjan2024/islamm11",
-          "mount": "/home/islamm11",
-          "size_bytes": 6745421250560,
-          "used_bytes": 829575266304,
-          "avail_bytes": 5915845984256,
-          "use_percent": "13%",
-          "fs_type": "zfs"
-        },
-        {
-          "source": "h100-litjan2024/manikm",
-          "mount": "/home/manikm",
-          "size_bytes": 6466075230208,
-          "used_bytes": 550229245952,
-          "avail_bytes": 5915845984256,
-          "use_percent": "9%",
-          "fs_type": "zfs"
-        },
-        {
-          "source": "h100-litjan2024/liangy15",
-          "mount": "/home/liangy15",
-          "size_bytes": 6395199094784,
-          "used_bytes": 479353110528,
-          "avail_bytes": 5915845984256,
-          "use_percent": "8%",
-          "fs_type": "zfs"
-        }
-      ]
+      "status": "unreachable",
+      "gpus": [],
+      "storage": []
     },
     "deeprecon": {
       "status": "ok",
@@ -424,8 +297,8 @@
           "source": "/dev/sda2",
           "mount": "/data",
           "size_bytes": 15670141526016,
-          "used_bytes": 14438278905856,
-          "avail_bytes": 442108788736,
+          "used_bytes": 14438278918144,
+          "avail_bytes": 442108776448,
           "use_percent": "98%",
           "fs_type": "ext4"
         },
@@ -433,7 +306,7 @@
           "source": "/dev/sdb3",
           "mount": "/",
           "size_bytes": 469900591104,
-          "used_bytes": 447145320448,
+          "used_bytes": 447145385984,
           "avail_bytes": 0,
           "use_percent": "100%",
           "fs_type": "ext4"
