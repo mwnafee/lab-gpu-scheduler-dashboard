@@ -1,10 +1,59 @@
 {
-  "updated_utc": "2026-12-10T21:34:05.975940+00:00",
+  "updated_utc": "2026-12-10T21:35:32.496899+00:00",
   "servers": {
     "axis0": {
-      "status": "unreachable",
-      "gpus": [],
-      "storage": []
+      "status": "ok",
+      "gpus": [
+        {
+          "index": "0",
+          "uuid": "GPU-5edd8cf7-a71e-4a7f-77be-8a5673dbb2f0",
+          "name": "NVIDIA TITAN RTX",
+          "used_mib": 1,
+          "total_mib": 24576,
+          "util_percent": 0,
+          "state": "free",
+          "processes": []
+        },
+        {
+          "index": "1",
+          "uuid": "GPU-442af73e-8628-b195-83b2-7506add343dc",
+          "name": "NVIDIA TITAN RTX",
+          "used_mib": 1,
+          "total_mib": 24576,
+          "util_percent": 0,
+          "state": "free",
+          "processes": []
+        }
+      ],
+      "storage": [
+        {
+          "source": "/dev/sdb1",
+          "mount": "/data",
+          "size_bytes": 19920462254080,
+          "used_bytes": 19216630923264,
+          "avail_bytes": 503803310080,
+          "use_percent": "98%",
+          "fs_type": "ext4"
+        },
+        {
+          "source": "/dev/nvme0n1p6",
+          "mount": "/home",
+          "size_bytes": 155350278144,
+          "used_bytes": 39060418560,
+          "avail_bytes": 108323934208,
+          "use_percent": "27%",
+          "fs_type": "ext4"
+        },
+        {
+          "source": "/dev/nvme0n1p2",
+          "mount": "/",
+          "size_bytes": 75149131776,
+          "used_bytes": 34589634560,
+          "avail_bytes": 36715950080,
+          "use_percent": "49%",
+          "fs_type": "ext4"
+        }
+      ]
     },
     "axis1": {
       "status": "ok",
@@ -73,8 +122,8 @@
           "source": "/dev/mapper/vg0-root",
           "mount": "/",
           "size_bytes": 67049664512,
-          "used_bytes": 37782028288,
-          "avail_bytes": 25814888448,
+          "used_bytes": 37782319104,
+          "avail_bytes": 25814597632,
           "use_percent": "60%",
           "fs_type": "ext4"
         }
@@ -187,8 +236,8 @@
           "source": "/dev/nvme4n1p3",
           "mount": "/",
           "size_bytes": 134145380352,
-          "used_bytes": 33500676096,
-          "avail_bytes": 93755981824,
+          "used_bytes": 33500995584,
+          "avail_bytes": 93755662336,
           "use_percent": "27%",
           "fs_type": "ext4"
         }
@@ -220,7 +269,7 @@
           "name": "NVIDIA H100 PCIe",
           "used_mib": 66823,
           "total_mib": 81559,
-          "util_percent": 0,
+          "util_percent": 54,
           "state": "busy",
           "processes": [
             {
@@ -326,8 +375,8 @@
           "source": "/dev/sda2",
           "mount": "/data",
           "size_bytes": 15670141526016,
-          "used_bytes": 14438270337024,
-          "avail_bytes": 442117357568,
+          "used_bytes": 14438270349312,
+          "avail_bytes": 442117345280,
           "use_percent": "98%",
           "fs_type": "ext4"
         },
@@ -335,7 +384,7 @@
           "source": "/dev/sdb3",
           "mount": "/",
           "size_bytes": 469900591104,
-          "used_bytes": 447747526656,
+          "used_bytes": 447747579904,
           "avail_bytes": 0,
           "use_percent": "100%",
           "fs_type": "ext4"
