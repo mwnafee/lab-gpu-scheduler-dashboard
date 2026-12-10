@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-10T03:43:47.464207+00:00",
+  "updated_utc": "2026-12-10T03:45:01.820412+00:00",
   "servers": {
     "axis0": {
       "status": "ok",
@@ -48,8 +48,8 @@
           "source": "/dev/nvme0n1p2",
           "mount": "/",
           "size_bytes": 75149131776,
-          "used_bytes": 34577260544,
-          "avail_bytes": 36728324096,
+          "used_bytes": 34577477632,
+          "avail_bytes": 36728107008,
           "use_percent": "49%",
           "fs_type": "ext4"
         }
@@ -113,8 +113,8 @@
           "source": "/dev/mapper/vg0-home",
           "mount": "/home",
           "size_bytes": 155826298880,
-          "used_bytes": 134033072128,
-          "avail_bytes": 13803077632,
+          "used_bytes": 134033076224,
+          "avail_bytes": 13803073536,
           "use_percent": "91%",
           "fs_type": "ext4"
         },
@@ -122,8 +122,8 @@
           "source": "/dev/mapper/vg0-root",
           "mount": "/",
           "size_bytes": 67049664512,
-          "used_bytes": 37737975808,
-          "avail_bytes": 25858940928,
+          "used_bytes": 37738299392,
+          "avail_bytes": 25858617344,
           "use_percent": "60%",
           "fs_type": "ext4"
         }
@@ -269,8 +269,8 @@
           "source": "/dev/md0p1",
           "mount": "/home",
           "size_bytes": 11429865578496,
-          "used_bytes": 6045404278784,
-          "avail_bytes": 4808351576064,
+          "used_bytes": 6045404282880,
+          "avail_bytes": 4808351571968,
           "use_percent": "56%",
           "fs_type": "ext4"
         },
@@ -278,8 +278,8 @@
           "source": "/dev/nvme4n1p3",
           "mount": "/",
           "size_bytes": 134145380352,
-          "used_bytes": 35160092672,
-          "avail_bytes": 92096565248,
+          "used_bytes": 35160588288,
+          "avail_bytes": 92096069632,
           "use_percent": "28%",
           "fs_type": "ext4"
         }
@@ -292,16 +292,22 @@
           "index": "0",
           "uuid": "GPU-51f4c93c-f581-bc5d-b66f-4bb8a664c3e7",
           "name": "NVIDIA H100 PCIe",
-          "used_mib": 61441,
+          "used_mib": 66403,
           "total_mib": 81559,
-          "util_percent": 0,
-          "state": "mid",
+          "util_percent": 99,
+          "state": "busy",
           "processes": [
             {
               "pid": "501998",
               "user": "islamm11",
               "name": "VLLM::Worker_TP0",
               "used_mib": 61430
+            },
+            {
+              "pid": "1606735",
+              "user": "fangc",
+              "name": "/remote/axis-data/fangc/home/miniforge3/envs/lamino/bin/python",
+              "used_mib": 4956
             }
           ]
         },
@@ -417,8 +423,8 @@
           "source": "/dev/sda2",
           "mount": "/data",
           "size_bytes": 15670141526016,
-          "used_bytes": 14438281986048,
-          "avail_bytes": 442105708544,
+          "used_bytes": 14438281998336,
+          "avail_bytes": 442105696256,
           "use_percent": "98%",
           "fs_type": "ext4"
         },
@@ -426,7 +432,7 @@
           "source": "/dev/sdb3",
           "mount": "/",
           "size_bytes": 469900591104,
-          "used_bytes": 447899471872,
+          "used_bytes": 447899529216,
           "avail_bytes": 0,
           "use_percent": "100%",
           "fs_type": "ext4"
