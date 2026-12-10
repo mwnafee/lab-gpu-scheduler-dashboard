@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-10T01:14:54.553019+00:00",
+  "updated_utc": "2026-12-10T01:16:08.940902+00:00",
   "servers": {
     "axis0": {
       "status": "ok",
@@ -48,8 +48,8 @@
           "source": "/dev/nvme0n1p2",
           "mount": "/",
           "size_bytes": 75149131776,
-          "used_bytes": 34581483520,
-          "avail_bytes": 36724101120,
+          "used_bytes": 34581680128,
+          "avail_bytes": 36723904512,
           "use_percent": "49%",
           "fs_type": "ext4"
         }
@@ -122,8 +122,8 @@
           "source": "/dev/mapper/vg0-root",
           "mount": "/",
           "size_bytes": 67049664512,
-          "used_bytes": 37723746304,
-          "avail_bytes": 25873170432,
+          "used_bytes": 37724000256,
+          "avail_bytes": 25872916480,
           "use_percent": "60%",
           "fs_type": "ext4"
         }
@@ -278,8 +278,8 @@
           "source": "/dev/nvme4n1p3",
           "mount": "/",
           "size_bytes": 134145380352,
-          "used_bytes": 35161669632,
-          "avail_bytes": 92094988288,
+          "used_bytes": 35162120192,
+          "avail_bytes": 92094537728,
           "use_percent": "28%",
           "fs_type": "ext4"
         }
@@ -292,9 +292,9 @@
           "index": "0",
           "uuid": "GPU-51f4c93c-f581-bc5d-b66f-4bb8a664c3e7",
           "name": "NVIDIA H100 PCIe",
-          "used_mib": 61441,
+          "used_mib": 63673,
           "total_mib": 81559,
-          "util_percent": 0,
+          "util_percent": 49,
           "state": "mid",
           "processes": [
             {
@@ -302,6 +302,12 @@
               "user": "islamm11",
               "name": "VLLM::Worker_TP0",
               "used_mib": 61430
+            },
+            {
+              "pid": "1306181",
+              "user": "fangc",
+              "name": "/remote/axis-data/fangc/home/miniforge3/envs/lamino/bin/python",
+              "used_mib": 2226
             }
           ]
         },
@@ -333,36 +339,36 @@
         {
           "source": "h100-litjan2024/azamm",
           "mount": "/home/azamm",
-          "size_bytes": 8685857406976,
+          "size_bytes": 8685857275904,
           "used_bytes": 2775229792256,
-          "avail_bytes": 5910627614720,
+          "avail_bytes": 5910627483648,
           "use_percent": "32%",
           "fs_type": "zfs"
         },
         {
           "source": "h100-litjan2024/islamm11",
           "mount": "/home/islamm11",
-          "size_bytes": 6740362002432,
+          "size_bytes": 6740361871360,
           "used_bytes": 829734387712,
-          "avail_bytes": 5910627614720,
+          "avail_bytes": 5910627483648,
           "use_percent": "13%",
           "fs_type": "zfs"
         },
         {
           "source": "h100-litjan2024/manikm",
           "mount": "/home/manikm",
-          "size_bytes": 6462637080576,
+          "size_bytes": 6462636949504,
           "used_bytes": 552009465856,
-          "avail_bytes": 5910627614720,
+          "avail_bytes": 5910627483648,
           "use_percent": "9%",
           "fs_type": "zfs"
         },
         {
           "source": "h100-litjan2024/liangy15",
           "mount": "/home/liangy15",
-          "size_bytes": 6389980725248,
+          "size_bytes": 6389980594176,
           "used_bytes": 479353110528,
-          "avail_bytes": 5910627614720,
+          "avail_bytes": 5910627483648,
           "use_percent": "8%",
           "fs_type": "zfs"
         }
@@ -417,8 +423,8 @@
           "source": "/dev/sda2",
           "mount": "/data",
           "size_bytes": 15670141526016,
-          "used_bytes": 14438280486912,
-          "avail_bytes": 442107207680,
+          "used_bytes": 14438280499200,
+          "avail_bytes": 442107195392,
           "use_percent": "98%",
           "fs_type": "ext4"
         },
@@ -426,7 +432,7 @@
           "source": "/dev/sdb3",
           "mount": "/",
           "size_bytes": 469900591104,
-          "used_bytes": 448699572224,
+          "used_bytes": 448699625472,
           "avail_bytes": 0,
           "use_percent": "100%",
           "fs_type": "ext4"
