@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-10T03:57:42.561978+00:00",
+  "updated_utc": "2026-12-10T03:58:58.846641+00:00",
   "servers": {
     "axis0": {
       "status": "ok",
@@ -48,8 +48,8 @@
           "source": "/dev/nvme0n1p2",
           "mount": "/",
           "size_bytes": 75149131776,
-          "used_bytes": 34579857408,
-          "avail_bytes": 36725727232,
+          "used_bytes": 34580111360,
+          "avail_bytes": 36725473280,
           "use_percent": "49%",
           "fs_type": "ext4"
         }
@@ -113,8 +113,8 @@
           "source": "/dev/mapper/vg0-home",
           "mount": "/home",
           "size_bytes": 155826298880,
-          "used_bytes": 134033092608,
-          "avail_bytes": 13803057152,
+          "used_bytes": 134033096704,
+          "avail_bytes": 13803053056,
           "use_percent": "91%",
           "fs_type": "ext4"
         },
@@ -122,8 +122,8 @@
           "source": "/dev/mapper/vg0-root",
           "mount": "/",
           "size_bytes": 67049664512,
-          "used_bytes": 37731241984,
-          "avail_bytes": 25865674752,
+          "used_bytes": 37731532800,
+          "avail_bytes": 25865383936,
           "use_percent": "60%",
           "fs_type": "ext4"
         }
@@ -278,8 +278,8 @@
           "source": "/dev/nvme4n1p3",
           "mount": "/",
           "size_bytes": 134145380352,
-          "used_bytes": 35165016064,
-          "avail_bytes": 92091641856,
+          "used_bytes": 35165589504,
+          "avail_bytes": 92091068416,
           "use_percent": "28%",
           "fs_type": "ext4"
         }
@@ -292,16 +292,22 @@
           "index": "0",
           "uuid": "GPU-51f4c93c-f581-bc5d-b66f-4bb8a664c3e7",
           "name": "NVIDIA H100 PCIe",
-          "used_mib": 61441,
+          "used_mib": 66223,
           "total_mib": 81559,
           "util_percent": 0,
-          "state": "mid",
+          "state": "busy",
           "processes": [
             {
               "pid": "501998",
               "user": "islamm11",
               "name": "VLLM::Worker_TP0",
               "used_mib": 61430
+            },
+            {
+              "pid": "1633478",
+              "user": "fangc",
+              "name": "/remote/axis-data/fangc/home/miniforge3/envs/lamino/bin/python",
+              "used_mib": 4776
             }
           ]
         },
@@ -417,8 +423,8 @@
           "source": "/dev/sda2",
           "mount": "/data",
           "size_bytes": 15670141526016,
-          "used_bytes": 14438282121216,
-          "avail_bytes": 442105573376,
+          "used_bytes": 14438282133504,
+          "avail_bytes": 442105561088,
           "use_percent": "98%",
           "fs_type": "ext4"
         },
@@ -426,7 +432,7 @@
           "source": "/dev/sdb3",
           "mount": "/",
           "size_bytes": 469900591104,
-          "used_bytes": 447900192768,
+          "used_bytes": 447900258304,
           "avail_bytes": 0,
           "use_percent": "100%",
           "fs_type": "ext4"
