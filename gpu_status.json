@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-13T08:00:57.407613+00:00",
+  "updated_utc": "2026-12-13T08:02:09.220345+00:00",
   "servers": {
     "axis0": {
       "status": "ok",
@@ -48,8 +48,8 @@
           "source": "/dev/nvme0n1p2",
           "mount": "/",
           "size_bytes": 75149131776,
-          "used_bytes": 34586034176,
-          "avail_bytes": 36719550464,
+          "used_bytes": 34586218496,
+          "avail_bytes": 36719366144,
           "use_percent": "49%",
           "fs_type": "ext4"
         }
@@ -122,8 +122,8 @@
           "source": "/dev/mapper/vg0-root",
           "mount": "/",
           "size_bytes": 67049664512,
-          "used_bytes": 37706530816,
-          "avail_bytes": 25890385920,
+          "used_bytes": 37706788864,
+          "avail_bytes": 25890127872,
           "use_percent": "60%",
           "fs_type": "ext4"
         }
@@ -196,16 +196,16 @@
           "index": "6",
           "uuid": "GPU-8414cfa7-2c64-d356-2b38-e1cc2cb7d463",
           "name": "NVIDIA H100 80GB HBM3",
-          "used_mib": 38407,
+          "used_mib": 68123,
           "total_mib": 81559,
-          "util_percent": 4,
-          "state": "mid",
+          "util_percent": 0,
+          "state": "busy",
           "processes": [
             {
               "pid": "3340927",
               "user": "manikm",
               "name": "VLLM::EngineCore",
-              "used_mib": 38360
+              "used_mib": 68076
             }
           ]
         },
@@ -213,11 +213,18 @@
           "index": "7",
           "uuid": "GPU-c3e858c3-04bb-b607-4d99-98502d0bfef5",
           "name": "NVIDIA H100 80GB HBM3",
-          "used_mib": 0,
+          "used_mib": 38407,
           "total_mib": 81559,
-          "util_percent": 0,
-          "state": "free",
-          "processes": []
+          "util_percent": 6,
+          "state": "mid",
+          "processes": [
+            {
+              "pid": "3342987",
+              "user": "manikm",
+              "name": "VLLM::EngineCore",
+              "used_mib": 38360
+            }
+          ]
         }
       ],
       "storage": [
@@ -234,8 +241,8 @@
           "source": "/dev/md0p1",
           "mount": "/home",
           "size_bytes": 11429865578496,
-          "used_bytes": 6163657039872,
-          "avail_bytes": 4690098814976,
+          "used_bytes": 6163659747328,
+          "avail_bytes": 4690096107520,
           "use_percent": "57%",
           "fs_type": "ext4"
         },
@@ -243,8 +250,8 @@
           "source": "/dev/nvme4n1p3",
           "mount": "/",
           "size_bytes": 134145380352,
-          "used_bytes": 33542836224,
-          "avail_bytes": 93713821696,
+          "used_bytes": 33543200768,
+          "avail_bytes": 93713457152,
           "use_percent": "27%",
           "fs_type": "ext4"
         }
@@ -382,8 +389,8 @@
           "source": "/dev/sda2",
           "mount": "/data",
           "size_bytes": 15670141526016,
-          "used_bytes": 14438307344384,
-          "avail_bytes": 442080350208,
+          "used_bytes": 14438307356672,
+          "avail_bytes": 442080337920,
           "use_percent": "98%",
           "fs_type": "ext4"
         },
@@ -391,7 +398,7 @@
           "source": "/dev/sdb3",
           "mount": "/",
           "size_bytes": 469900591104,
-          "used_bytes": 447816691712,
+          "used_bytes": 447816749056,
           "avail_bytes": 0,
           "use_percent": "100%",
           "fs_type": "ext4"
