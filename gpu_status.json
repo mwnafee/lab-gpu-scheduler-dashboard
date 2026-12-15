@@ -1,10 +1,66 @@
 {
-  "updated_utc": "2026-12-15T20:57:27.107025+00:00",
+  "updated_utc": "2026-12-15T20:58:58.587818+00:00",
   "servers": {
     "axis0": {
-      "status": "unreachable",
-      "gpus": [],
-      "storage": []
+      "status": "ok",
+      "gpus": [
+        {
+          "index": "0",
+          "uuid": "GPU-5edd8cf7-a71e-4a7f-77be-8a5673dbb2f0",
+          "name": "NVIDIA TITAN RTX",
+          "used_mib": 23302,
+          "total_mib": 24576,
+          "util_percent": 33,
+          "state": "busy",
+          "processes": [
+            {
+              "pid": "2628192",
+              "user": "azamm",
+              "name": "/home/azamm/miniconda3/envs/lh/bin/python",
+              "used_mib": 23298
+            }
+          ]
+        },
+        {
+          "index": "1",
+          "uuid": "GPU-442af73e-8628-b195-83b2-7506add343dc",
+          "name": "NVIDIA TITAN RTX",
+          "used_mib": 1,
+          "total_mib": 24576,
+          "util_percent": 0,
+          "state": "free",
+          "processes": []
+        }
+      ],
+      "storage": [
+        {
+          "source": "/dev/sdb1",
+          "mount": "/data",
+          "size_bytes": 19920462254080,
+          "used_bytes": 19216480075776,
+          "avail_bytes": 503954157568,
+          "use_percent": "98%",
+          "fs_type": "ext4"
+        },
+        {
+          "source": "/dev/nvme0n1p6",
+          "mount": "/home",
+          "size_bytes": 155350278144,
+          "used_bytes": 42423603200,
+          "avail_bytes": 104960749568,
+          "use_percent": "29%",
+          "fs_type": "ext4"
+        },
+        {
+          "source": "/dev/nvme0n1p2",
+          "mount": "/",
+          "size_bytes": 75149131776,
+          "used_bytes": 34592129024,
+          "avail_bytes": 36713455616,
+          "use_percent": "49%",
+          "fs_type": "ext4"
+        }
+      ]
     },
     "axis1": {
       "status": "ok",
@@ -64,8 +120,8 @@
           "source": "/dev/mapper/vg0-home",
           "mount": "/home",
           "size_bytes": 155826298880,
-          "used_bytes": 127353409536,
-          "avail_bytes": 20482740224,
+          "used_bytes": 127353683968,
+          "avail_bytes": 20482465792,
           "use_percent": "87%",
           "fs_type": "ext4"
         },
@@ -73,8 +129,8 @@
           "source": "/dev/mapper/vg0-root",
           "mount": "/",
           "size_bytes": 67049664512,
-          "used_bytes": 37712429056,
-          "avail_bytes": 25884487680,
+          "used_bytes": 37712723968,
+          "avail_bytes": 25884192768,
           "use_percent": "60%",
           "fs_type": "ext4"
         }
@@ -227,8 +283,8 @@
           "source": "/dev/md0p1",
           "mount": "/home",
           "size_bytes": 11429865578496,
-          "used_bytes": 6236276658176,
-          "avail_bytes": 4617479196672,
+          "used_bytes": 6236276781056,
+          "avail_bytes": 4617479073792,
           "use_percent": "58%",
           "fs_type": "ext4"
         },
@@ -236,8 +292,8 @@
           "source": "/dev/nvme4n1p3",
           "mount": "/",
           "size_bytes": 134145380352,
-          "used_bytes": 33695862784,
-          "avail_bytes": 93560795136,
+          "used_bytes": 33696382976,
+          "avail_bytes": 93560274944,
           "use_percent": "27%",
           "fs_type": "ext4"
         }
@@ -375,8 +431,8 @@
           "source": "/dev/sda2",
           "mount": "/data",
           "size_bytes": 15670141526016,
-          "used_bytes": 14438280110080,
-          "avail_bytes": 442107584512,
+          "used_bytes": 14438280118272,
+          "avail_bytes": 442107576320,
           "use_percent": "98%",
           "fs_type": "ext4"
         },
@@ -384,7 +440,7 @@
           "source": "/dev/sdb3",
           "mount": "/",
           "size_bytes": 469900591104,
-          "used_bytes": 447810449408,
+          "used_bytes": 447810519040,
           "avail_bytes": 0,
           "use_percent": "100%",
           "fs_type": "ext4"
