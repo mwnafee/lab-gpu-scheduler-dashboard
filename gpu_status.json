@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-18T04:04:34.455331+00:00",
+  "updated_utc": "2026-12-18T04:05:52.508521+00:00",
   "servers": {
     "axis0": {
       "status": "ok",
@@ -48,8 +48,8 @@
           "source": "/dev/nvme0n1p2",
           "mount": "/",
           "size_bytes": 75149131776,
-          "used_bytes": 34599268352,
-          "avail_bytes": 36706316288,
+          "used_bytes": 34599571456,
+          "avail_bytes": 36706013184,
           "use_percent": "49%",
           "fs_type": "ext4"
         }
@@ -132,8 +132,8 @@
           "source": "/dev/md0",
           "mount": "/scratch",
           "size_bytes": 9524376285184,
-          "used_bytes": 4755136204800,
-          "avail_bytes": 4289161355264,
+          "used_bytes": 4755136212992,
+          "avail_bytes": 4289161347072,
           "use_percent": "53%",
           "fs_type": "ext4"
         },
@@ -141,8 +141,8 @@
           "source": "/dev/mapper/vg0-home",
           "mount": "/home",
           "size_bytes": 155826298880,
-          "used_bytes": 129867137024,
-          "avail_bytes": 17969012736,
+          "used_bytes": 129867141120,
+          "avail_bytes": 17969008640,
           "use_percent": "88%",
           "fs_type": "ext4"
         },
@@ -150,8 +150,8 @@
           "source": "/dev/mapper/vg0-root",
           "mount": "/",
           "size_bytes": 67049664512,
-          "used_bytes": 37737881600,
-          "avail_bytes": 25859035136,
+          "used_bytes": 37738364928,
+          "avail_bytes": 25858551808,
           "use_percent": "60%",
           "fs_type": "ext4"
         }
@@ -269,7 +269,7 @@
           "name": "NVIDIA H100 80GB HBM3",
           "used_mib": 73913,
           "total_mib": 81559,
-          "util_percent": 100,
+          "util_percent": 74,
           "state": "busy",
           "processes": [
             {
@@ -292,8 +292,8 @@
           "source": "/dev/md1",
           "mount": "/space",
           "size_bytes": 45897978388480,
-          "used_bytes": 42392842981376,
-          "avail_bytes": 3044294172672,
+          "used_bytes": 42392843001856,
+          "avail_bytes": 3044294152192,
           "use_percent": "94%",
           "fs_type": "ext4"
         },
@@ -301,8 +301,8 @@
           "source": "/dev/md0p1",
           "mount": "/home",
           "size_bytes": 11429865578496,
-          "used_bytes": 6241534058496,
-          "avail_bytes": 4612221796352,
+          "used_bytes": 6241534435328,
+          "avail_bytes": 4612221419520,
           "use_percent": "58%",
           "fs_type": "ext4"
         },
@@ -310,57 +310,16 @@
           "source": "/dev/nvme4n1p3",
           "mount": "/",
           "size_bytes": 134145380352,
-          "used_bytes": 34548985856,
-          "avail_bytes": 92707672064,
+          "used_bytes": 34549731328,
+          "avail_bytes": 92706926592,
           "use_percent": "28%",
           "fs_type": "ext4"
         }
       ]
     },
     "h100-litjan2024": {
-      "status": "ok",
-      "gpus": [
-        {
-          "index": "0",
-          "uuid": "GPU-51f4c93c-f581-bc5d-b66f-4bb8a664c3e7",
-          "name": "NVIDIA H100 PCIe",
-          "used_mib": 61441,
-          "total_mib": 81559,
-          "util_percent": 0,
-          "state": "mid",
-          "processes": [
-            {
-              "pid": "501998",
-              "user": "islamm11",
-              "name": "VLLM::Worker_TP0",
-              "used_mib": 61430
-            }
-          ]
-        },
-        {
-          "index": "1",
-          "uuid": "GPU-cbf8c219-f716-c2e7-0fa0-943605bdd357",
-          "name": "NVIDIA H100 PCIe",
-          "used_mib": 66823,
-          "total_mib": 81559,
-          "util_percent": 0,
-          "state": "busy",
-          "processes": [
-            {
-              "pid": "501999",
-              "user": "islamm11",
-              "name": "VLLM::Worker_TP1",
-              "used_mib": 61166
-            },
-            {
-              "pid": "500636",
-              "user": "islamm11",
-              "name": "/home/islamm11/anaconda3/envs/mimic_tts/bin/python",
-              "used_mib": 5640
-            }
-          ]
-        }
-      ],
+      "status": "unreachable",
+      "gpus": [],
       "storage": [
         {
           "source": "h100-litjan2024/azamm",
@@ -449,8 +408,8 @@
           "source": "/dev/sda2",
           "mount": "/data",
           "size_bytes": 15670141526016,
-          "used_bytes": 14438282727424,
-          "avail_bytes": 442104967168,
+          "used_bytes": 14438282752000,
+          "avail_bytes": 442104942592,
           "use_percent": "98%",
           "fs_type": "ext4"
         },
@@ -458,7 +417,7 @@
           "source": "/dev/sdb3",
           "mount": "/",
           "size_bytes": 469900591104,
-          "used_bytes": 447724494848,
+          "used_bytes": 447732948992,
           "avail_bytes": 0,
           "use_percent": "100%",
           "fs_type": "ext4"
