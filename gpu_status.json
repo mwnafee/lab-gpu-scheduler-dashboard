@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-20T04:39:01.307502+00:00",
+  "updated_utc": "2026-12-20T04:40:13.465322+00:00",
   "servers": {
     "axis0": {
       "status": "ok",
@@ -48,8 +48,8 @@
           "source": "/dev/nvme0n1p2",
           "mount": "/",
           "size_bytes": 75149131776,
-          "used_bytes": 34596995072,
-          "avail_bytes": 36708589568,
+          "used_bytes": 34597306368,
+          "avail_bytes": 36708278272,
           "use_percent": "49%",
           "fs_type": "ext4"
         }
@@ -122,8 +122,8 @@
           "source": "/dev/mapper/vg0-root",
           "mount": "/",
           "size_bytes": 67049664512,
-          "used_bytes": 37777133568,
-          "avail_bytes": 25819783168,
+          "used_bytes": 37777432576,
+          "avail_bytes": 25819484160,
           "use_percent": "60%",
           "fs_type": "ext4"
         }
@@ -176,11 +176,18 @@
           "index": "4",
           "uuid": "GPU-4dacf825-b66f-9901-fa7e-e2d9493edd67",
           "name": "NVIDIA H100 80GB HBM3",
-          "used_mib": 3077,
+          "used_mib": 1693,
           "total_mib": 81559,
-          "util_percent": 0,
+          "util_percent": 13,
           "state": "free",
-          "processes": []
+          "processes": [
+            {
+              "pid": "2258768",
+              "user": "wangj68",
+              "name": "/home/wangj68/anaconda3/envs/drifting/bin/python",
+              "used_mib": 1684
+            }
+          ]
         },
         {
           "index": "5",
@@ -232,8 +239,8 @@
           "source": "/dev/md1",
           "mount": "/space",
           "size_bytes": 45897978388480,
-          "used_bytes": 42400752107520,
-          "avail_bytes": 3036385046528,
+          "used_bytes": 42400752386048,
+          "avail_bytes": 3036384768000,
           "use_percent": "94%",
           "fs_type": "ext4"
         },
@@ -241,8 +248,8 @@
           "source": "/dev/md0p1",
           "mount": "/home",
           "size_bytes": 11429865578496,
-          "used_bytes": 6244788891648,
-          "avail_bytes": 4608966963200,
+          "used_bytes": 6244789014528,
+          "avail_bytes": 4608966840320,
           "use_percent": "58%",
           "fs_type": "ext4"
         },
@@ -250,8 +257,8 @@
           "source": "/dev/nvme4n1p3",
           "mount": "/",
           "size_bytes": 134145380352,
-          "used_bytes": 34906324992,
-          "avail_bytes": 92350332928,
+          "used_bytes": 34900721664,
+          "avail_bytes": 92355936256,
           "use_percent": "28%",
           "fs_type": "ext4"
         }
@@ -389,8 +396,8 @@
           "source": "/dev/sda2",
           "mount": "/data",
           "size_bytes": 15670141526016,
-          "used_bytes": 14438281154560,
-          "avail_bytes": 442106540032,
+          "used_bytes": 14438281166848,
+          "avail_bytes": 442106527744,
           "use_percent": "98%",
           "fs_type": "ext4"
         },
@@ -398,7 +405,7 @@
           "source": "/dev/sdb3",
           "mount": "/",
           "size_bytes": 469900591104,
-          "used_bytes": 447800549376,
+          "used_bytes": 447800672256,
           "avail_bytes": 0,
           "use_percent": "100%",
           "fs_type": "ext4"
