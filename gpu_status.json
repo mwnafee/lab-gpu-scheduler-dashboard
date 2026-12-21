@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-21T19:39:03.288838+00:00",
+  "updated_utc": "2026-12-21T19:40:16.408610+00:00",
   "servers": {
     "axis0": {
       "status": "ok",
@@ -48,8 +48,8 @@
           "source": "/dev/nvme0n1p2",
           "mount": "/",
           "size_bytes": 75149131776,
-          "used_bytes": 34589749248,
-          "avail_bytes": 36715835392,
+          "used_bytes": 34590031872,
+          "avail_bytes": 36715552768,
           "use_percent": "49%",
           "fs_type": "ext4"
         }
@@ -122,8 +122,8 @@
           "source": "/dev/mapper/vg0-root",
           "mount": "/",
           "size_bytes": 67049664512,
-          "used_bytes": 37740843008,
-          "avail_bytes": 25856073728,
+          "used_bytes": 37741109248,
+          "avail_bytes": 25855807488,
           "use_percent": "60%",
           "fs_type": "ext4"
         }
@@ -173,11 +173,18 @@
           "index": "3",
           "uuid": "GPU-815c1e9e-5c3c-ab50-d13a-1999257c8ae3",
           "name": "NVIDIA H100 80GB HBM3",
-          "used_mib": 0,
+          "used_mib": 72653,
           "total_mib": 81559,
-          "util_percent": 0,
-          "state": "free",
-          "processes": []
+          "util_percent": 100,
+          "state": "busy",
+          "processes": [
+            {
+              "pid": "1141139",
+              "user": "manikm",
+              "name": "VLLM::EngineCore",
+              "used_mib": 72642
+            }
+          ]
         },
         {
           "index": "4",
@@ -248,8 +255,8 @@
           "source": "/dev/md0p1",
           "mount": "/home",
           "size_bytes": 11429865578496,
-          "used_bytes": 6564382445568,
-          "avail_bytes": 4289373409280,
+          "used_bytes": 6564383432704,
+          "avail_bytes": 4289372422144,
           "use_percent": "61%",
           "fs_type": "ext4"
         },
@@ -257,8 +264,8 @@
           "source": "/dev/nvme4n1p3",
           "mount": "/",
           "size_bytes": 134145380352,
-          "used_bytes": 35668529152,
-          "avail_bytes": 91588128768,
+          "used_bytes": 35669032960,
+          "avail_bytes": 91587624960,
           "use_percent": "29%",
           "fs_type": "ext4"
         }
@@ -312,36 +319,36 @@
         {
           "source": "h100-litjan2024/azamm",
           "mount": "/home/azamm",
-          "size_bytes": 8683958042624,
+          "size_bytes": 8683957911552,
           "used_bytes": 2775229792256,
-          "avail_bytes": 5908728250368,
+          "avail_bytes": 5908728119296,
           "use_percent": "32%",
           "fs_type": "zfs"
         },
         {
           "source": "h100-litjan2024/islamm11",
           "mount": "/home/islamm11",
-          "size_bytes": 6738461589504,
+          "size_bytes": 6738461458432,
           "used_bytes": 829733339136,
-          "avail_bytes": 5908728250368,
+          "avail_bytes": 5908728119296,
           "use_percent": "13%",
           "fs_type": "zfs"
         },
         {
           "source": "h100-litjan2024/manikm",
           "mount": "/home/manikm",
-          "size_bytes": 6456826789888,
+          "size_bytes": 6456826658816,
           "used_bytes": 548098539520,
-          "avail_bytes": 5908728250368,
+          "avail_bytes": 5908728119296,
           "use_percent": "9%",
           "fs_type": "zfs"
         },
         {
           "source": "h100-litjan2024/liangy15",
           "mount": "/home/liangy15",
-          "size_bytes": 6388081360896,
+          "size_bytes": 6388081229824,
           "used_bytes": 479353110528,
-          "avail_bytes": 5908728250368,
+          "avail_bytes": 5908728119296,
           "use_percent": "8%",
           "fs_type": "zfs"
         }
@@ -396,8 +403,8 @@
           "source": "/dev/sda2",
           "mount": "/data",
           "size_bytes": 15670141526016,
-          "used_bytes": 14438305271808,
-          "avail_bytes": 442082422784,
+          "used_bytes": 14438305284096,
+          "avail_bytes": 442082410496,
           "use_percent": "98%",
           "fs_type": "ext4"
         },
@@ -405,7 +412,7 @@
           "source": "/dev/sdb3",
           "mount": "/",
           "size_bytes": 469900591104,
-          "used_bytes": 447745626112,
+          "used_bytes": 447745679360,
           "avail_bytes": 0,
           "use_percent": "100%",
           "fs_type": "ext4"
