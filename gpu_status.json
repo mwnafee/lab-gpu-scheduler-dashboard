@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-22T23:03:44.608298+00:00",
+  "updated_utc": "2026-12-22T23:05:03.712158+00:00",
   "servers": {
     "axis0": {
       "status": "ok",
@@ -48,8 +48,8 @@
           "source": "/dev/nvme0n1p2",
           "mount": "/",
           "size_bytes": 75149131776,
-          "used_bytes": 34593431552,
-          "avail_bytes": 36712153088,
+          "used_bytes": 34593746944,
+          "avail_bytes": 36711837696,
           "use_percent": "49%",
           "fs_type": "ext4"
         }
@@ -104,8 +104,8 @@
           "source": "/dev/md0",
           "mount": "/scratch",
           "size_bytes": 9524376285184,
-          "used_bytes": 4830859116544,
-          "avail_bytes": 4213438443520,
+          "used_bytes": 4831108386816,
+          "avail_bytes": 4213189173248,
           "use_percent": "54%",
           "fs_type": "ext4"
         },
@@ -113,8 +113,8 @@
           "source": "/dev/mapper/vg0-home",
           "mount": "/home",
           "size_bytes": 155826298880,
-          "used_bytes": 131363266560,
-          "avail_bytes": 16472883200,
+          "used_bytes": 131363270656,
+          "avail_bytes": 16472879104,
           "use_percent": "89%",
           "fs_type": "ext4"
         },
@@ -122,8 +122,8 @@
           "source": "/dev/mapper/vg0-root",
           "mount": "/",
           "size_bytes": 67049664512,
-          "used_bytes": 37752410112,
-          "avail_bytes": 25844506624,
+          "used_bytes": 37752815616,
+          "avail_bytes": 25844101120,
           "use_percent": "60%",
           "fs_type": "ext4"
         }
@@ -146,11 +146,18 @@
           "index": "1",
           "uuid": "GPU-2fffcf08-0d9f-7eed-2164-c243a2660bcd",
           "name": "NVIDIA H100 80GB HBM3",
-          "used_mib": 0,
+          "used_mib": 1567,
           "total_mib": 81559,
-          "util_percent": 0,
+          "util_percent": 35,
           "state": "free",
-          "processes": []
+          "processes": [
+            {
+              "pid": "3584229",
+              "user": "wangj68",
+              "name": "python",
+              "used_mib": 1558
+            }
+          ]
         },
         {
           "index": "2",
@@ -218,8 +225,8 @@
           "source": "/dev/md1",
           "mount": "/space",
           "size_bytes": 45897978388480,
-          "used_bytes": 42400776368128,
-          "avail_bytes": 3036360785920,
+          "used_bytes": 42400782667776,
+          "avail_bytes": 3036354486272,
           "use_percent": "94%",
           "fs_type": "ext4"
         },
@@ -236,8 +243,8 @@
           "source": "/dev/nvme4n1p3",
           "mount": "/",
           "size_bytes": 134145380352,
-          "used_bytes": 35832397824,
-          "avail_bytes": 91424260096,
+          "used_bytes": 35832791040,
+          "avail_bytes": 91423866880,
           "use_percent": "29%",
           "fs_type": "ext4"
         }
@@ -375,8 +382,8 @@
           "source": "/dev/sda2",
           "mount": "/data",
           "size_bytes": 15670141526016,
-          "used_bytes": 14438287400960,
-          "avail_bytes": 442100293632,
+          "used_bytes": 14438287413248,
+          "avail_bytes": 442100281344,
           "use_percent": "98%",
           "fs_type": "ext4"
         },
@@ -384,7 +391,7 @@
           "source": "/dev/sdb3",
           "mount": "/",
           "size_bytes": 469900591104,
-          "used_bytes": 447816732672,
+          "used_bytes": 447816826880,
           "avail_bytes": 0,
           "use_percent": "100%",
           "fs_type": "ext4"
