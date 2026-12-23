@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-23T17:30:41.382721+00:00",
+  "updated_utc": "2026-12-23T17:31:57.716275+00:00",
   "servers": {
     "axis0": {
       "status": "ok",
@@ -39,8 +39,8 @@
           "source": "/dev/nvme0n1p6",
           "mount": "/home",
           "size_bytes": 155350278144,
-          "used_bytes": 50275385344,
-          "avail_bytes": 97108967424,
+          "used_bytes": 50275389440,
+          "avail_bytes": 97108963328,
           "use_percent": "35%",
           "fs_type": "ext4"
         },
@@ -48,8 +48,8 @@
           "source": "/dev/nvme0n1p2",
           "mount": "/",
           "size_bytes": 75149131776,
-          "used_bytes": 34602070016,
-          "avail_bytes": 36703514624,
+          "used_bytes": 34602397696,
+          "avail_bytes": 36703186944,
           "use_percent": "49%",
           "fs_type": "ext4"
         }
@@ -122,8 +122,8 @@
           "source": "/dev/mapper/vg0-root",
           "mount": "/",
           "size_bytes": 67049664512,
-          "used_bytes": 37791604736,
-          "avail_bytes": 25805312000,
+          "used_bytes": 37791977472,
+          "avail_bytes": 25804939264,
           "use_percent": "60%",
           "fs_type": "ext4"
         }
@@ -138,7 +138,7 @@
           "name": "NVIDIA H100 80GB HBM3",
           "used_mib": 1927,
           "total_mib": 81559,
-          "util_percent": 29,
+          "util_percent": 32,
           "state": "free",
           "processes": [
             {
@@ -172,7 +172,7 @@
           "name": "NVIDIA H100 80GB HBM3",
           "used_mib": 1927,
           "total_mib": 81559,
-          "util_percent": 32,
+          "util_percent": 46,
           "state": "free",
           "processes": [
             {
@@ -206,7 +206,7 @@
           "name": "NVIDIA H100 80GB HBM3",
           "used_mib": 1927,
           "total_mib": 81559,
-          "util_percent": 33,
+          "util_percent": 31,
           "state": "free",
           "processes": [
             {
@@ -223,7 +223,7 @@
           "name": "NVIDIA H100 80GB HBM3",
           "used_mib": 1763,
           "total_mib": 81559,
-          "util_percent": 31,
+          "util_percent": 32,
           "state": "free",
           "processes": [
             {
@@ -238,11 +238,18 @@
           "index": "6",
           "uuid": "GPU-8414cfa7-2c64-d356-2b38-e1cc2cb7d463",
           "name": "NVIDIA H100 80GB HBM3",
-          "used_mib": 0,
+          "used_mib": 74129,
           "total_mib": 81559,
           "util_percent": 0,
-          "state": "free",
-          "processes": []
+          "state": "busy",
+          "processes": [
+            {
+              "pid": "1799178",
+              "user": "islamm11",
+              "name": "VLLM::EngineCore",
+              "used_mib": 74120
+            }
+          ]
         },
         {
           "index": "7",
@@ -267,8 +274,8 @@
           "source": "/dev/md1",
           "mount": "/space",
           "size_bytes": 45897978388480,
-          "used_bytes": 42454053896192,
-          "avail_bytes": 2983083257856,
+          "used_bytes": 42454060904448,
+          "avail_bytes": 2983076249600,
           "use_percent": "94%",
           "fs_type": "ext4"
         },
@@ -276,8 +283,8 @@
           "source": "/dev/md0p1",
           "mount": "/home",
           "size_bytes": 11429865578496,
-          "used_bytes": 6641378680832,
-          "avail_bytes": 4212377174016,
+          "used_bytes": 6641353510912,
+          "avail_bytes": 4212402343936,
           "use_percent": "62%",
           "fs_type": "ext4"
         },
@@ -285,8 +292,8 @@
           "source": "/dev/nvme4n1p3",
           "mount": "/",
           "size_bytes": 134145380352,
-          "used_bytes": 36083109888,
-          "avail_bytes": 91173548032,
+          "used_bytes": 36083634176,
+          "avail_bytes": 91173023744,
           "use_percent": "29%",
           "fs_type": "ext4"
         }
@@ -424,8 +431,8 @@
           "source": "/dev/sda2",
           "mount": "/data",
           "size_bytes": 15670141526016,
-          "used_bytes": 14438298599424,
-          "avail_bytes": 442089095168,
+          "used_bytes": 14438298611712,
+          "avail_bytes": 442089082880,
           "use_percent": "98%",
           "fs_type": "ext4"
         },
@@ -433,7 +440,7 @@
           "source": "/dev/sdb3",
           "mount": "/",
           "size_bytes": 469900591104,
-          "used_bytes": 447733862400,
+          "used_bytes": 447733919744,
           "avail_bytes": 0,
           "use_percent": "100%",
           "fs_type": "ext4"
