@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-28T01:21:35.827843+00:00",
+  "updated_utc": "2026-12-28T01:22:46.783769+00:00",
   "servers": {
     "axis0": {
       "status": "ok",
@@ -48,8 +48,8 @@
           "source": "/dev/nvme0n1p2",
           "mount": "/",
           "size_bytes": 75149131776,
-          "used_bytes": 34608627712,
-          "avail_bytes": 36696956928,
+          "used_bytes": 34608934912,
+          "avail_bytes": 36696649728,
           "use_percent": "49%",
           "fs_type": "ext4"
         }
@@ -122,8 +122,8 @@
           "source": "/dev/mapper/vg0-root",
           "mount": "/",
           "size_bytes": 67049664512,
-          "used_bytes": 37775896576,
-          "avail_bytes": 25821020160,
+          "used_bytes": 37776187392,
+          "avail_bytes": 25820729344,
           "use_percent": "60%",
           "fs_type": "ext4"
         }
@@ -136,11 +136,18 @@
           "index": "0",
           "uuid": "GPU-4fe8d37d-e43a-e90a-62ab-b8b2d654a66b",
           "name": "NVIDIA H100 80GB HBM3",
-          "used_mib": 0,
+          "used_mib": 50537,
           "total_mib": 81559,
           "util_percent": 0,
-          "state": "free",
-          "processes": []
+          "state": "mid",
+          "processes": [
+            {
+              "pid": "3819850",
+              "user": "manikm",
+              "name": "VLLM::EngineCore",
+              "used_mib": 50528
+            }
+          ]
         },
         {
           "index": "1",
@@ -156,21 +163,35 @@
           "index": "2",
           "uuid": "GPU-9291d44c-11e1-33ed-b66a-82bb7f7483db",
           "name": "NVIDIA H100 80GB HBM3",
-          "used_mib": 0,
+          "used_mib": 74157,
           "total_mib": 81559,
-          "util_percent": 0,
-          "state": "free",
-          "processes": []
+          "util_percent": 100,
+          "state": "busy",
+          "processes": [
+            {
+              "pid": "3818704",
+              "user": "manikm",
+              "name": "VLLM::EngineCore",
+              "used_mib": 74148
+            }
+          ]
         },
         {
           "index": "3",
           "uuid": "GPU-815c1e9e-5c3c-ab50-d13a-1999257c8ae3",
           "name": "NVIDIA H100 80GB HBM3",
-          "used_mib": 0,
+          "used_mib": 74111,
           "total_mib": 81559,
-          "util_percent": 0,
-          "state": "free",
-          "processes": []
+          "util_percent": 100,
+          "state": "busy",
+          "processes": [
+            {
+              "pid": "3819579",
+              "user": "manikm",
+              "name": "VLLM::EngineCore",
+              "used_mib": 74102
+            }
+          ]
         },
         {
           "index": "4",
@@ -227,8 +248,8 @@
           "source": "/dev/md0p1",
           "mount": "/home",
           "size_bytes": 11429865578496,
-          "used_bytes": 6703160307712,
-          "avail_bytes": 4150595547136,
+          "used_bytes": 6703228821504,
+          "avail_bytes": 4150527033344,
           "use_percent": "62%",
           "fs_type": "ext4"
         },
@@ -236,8 +257,8 @@
           "source": "/dev/nvme4n1p3",
           "mount": "/",
           "size_bytes": 134145380352,
-          "used_bytes": 36279885824,
-          "avail_bytes": 90976772096,
+          "used_bytes": 36281675776,
+          "avail_bytes": 90974982144,
           "use_percent": "29%",
           "fs_type": "ext4"
         }
@@ -375,8 +396,8 @@
           "source": "/dev/sda2",
           "mount": "/data",
           "size_bytes": 15670141526016,
-          "used_bytes": 14438312062976,
-          "avail_bytes": 442075631616,
+          "used_bytes": 14438312075264,
+          "avail_bytes": 442075619328,
           "use_percent": "98%",
           "fs_type": "ext4"
         },
@@ -384,7 +405,7 @@
           "source": "/dev/sdb3",
           "mount": "/",
           "size_bytes": 469900591104,
-          "used_bytes": 447796588544,
+          "used_bytes": 447796649984,
           "avail_bytes": 0,
           "use_percent": "100%",
           "fs_type": "ext4"
