@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2027-01-01T21:49:21.098506+00:00",
+  "updated_utc": "2027-01-01T21:50:33.566240+00:00",
   "servers": {
     "axis0": {
       "status": "ok",
@@ -8,20 +8,33 @@
           "index": "0",
           "uuid": "GPU-5edd8cf7-a71e-4a7f-77be-8a5673dbb2f0",
           "name": "NVIDIA TITAN RTX",
-          "used_mib": 1,
+          "used_mib": 2710,
           "total_mib": 24576,
-          "util_percent": 0,
-          "state": "free",
-          "processes": []
+          "util_percent": 98,
+          "state": "mid",
+          "processes": [
+            {
+              "pid": "29260",
+              "user": "chenk14",
+              "name": "python",
+              "used_mib": 1116
+            },
+            {
+              "pid": "29262",
+              "user": "chenk14",
+              "name": "python",
+              "used_mib": 1592
+            }
+          ]
         },
         {
           "index": "1",
           "uuid": "GPU-442af73e-8628-b195-83b2-7506add343dc",
           "name": "NVIDIA TITAN RTX",
-          "used_mib": 1772,
+          "used_mib": 2884,
           "total_mib": 24576,
-          "util_percent": 15,
-          "state": "free",
+          "util_percent": 69,
+          "state": "mid",
           "processes": [
             {
               "pid": "26068",
@@ -34,6 +47,12 @@
               "user": "nafeem",
               "name": "/data/nafeem/miniconda3/envs/monai_nodule/bin/python",
               "used_mib": 884
+            },
+            {
+              "pid": "29261",
+              "user": "chenk14",
+              "name": "python",
+              "used_mib": 1114
             }
           ]
         }
@@ -43,8 +62,8 @@
           "source": "/dev/sdb1",
           "mount": "/data",
           "size_bytes": 19920462254080,
-          "used_bytes": 16143414427648,
-          "avail_bytes": 3577019805696,
+          "used_bytes": 16143670317056,
+          "avail_bytes": 3576763916288,
           "use_percent": "82%",
           "fs_type": "ext4"
         },
@@ -61,8 +80,8 @@
           "source": "/dev/nvme0n1p2",
           "mount": "/",
           "size_bytes": 75149131776,
-          "used_bytes": 34606456832,
-          "avail_bytes": 36699127808,
+          "used_bytes": 34607161344,
+          "avail_bytes": 36698423296,
           "use_percent": "49%",
           "fs_type": "ext4"
         }
@@ -135,8 +154,8 @@
           "source": "/dev/mapper/vg0-root",
           "mount": "/",
           "size_bytes": 67049664512,
-          "used_bytes": 37837357056,
-          "avail_bytes": 25759559680,
+          "used_bytes": 37837742080,
+          "avail_bytes": 25759174656,
           "use_percent": "60%",
           "fs_type": "ext4"
         }
@@ -247,8 +266,8 @@
           "source": "/dev/md0p1",
           "mount": "/home",
           "size_bytes": 11429865578496,
-          "used_bytes": 6748320403456,
-          "avail_bytes": 4105435451392,
+          "used_bytes": 6748320415744,
+          "avail_bytes": 4105435439104,
           "use_percent": "63%",
           "fs_type": "ext4"
         },
@@ -256,8 +275,8 @@
           "source": "/dev/nvme4n1p3",
           "mount": "/",
           "size_bytes": 134145380352,
-          "used_bytes": 42334531584,
-          "avail_bytes": 84922126336,
+          "used_bytes": 42323767296,
+          "avail_bytes": 84932890624,
           "use_percent": "34%",
           "fs_type": "ext4"
         }
@@ -395,8 +414,8 @@
           "source": "/dev/sda2",
           "mount": "/data",
           "size_bytes": 15670141526016,
-          "used_bytes": 14438284591104,
-          "avail_bytes": 442103103488,
+          "used_bytes": 14438284611584,
+          "avail_bytes": 442103083008,
           "use_percent": "98%",
           "fs_type": "ext4"
         },
@@ -404,7 +423,7 @@
           "source": "/dev/sdb3",
           "mount": "/",
           "size_bytes": 469900591104,
-          "used_bytes": 447795306496,
+          "used_bytes": 447795363840,
           "avail_bytes": 0,
           "use_percent": "100%",
           "fs_type": "ext4"
