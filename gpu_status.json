@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2027-01-01T06:17:12.990343+00:00",
+  "updated_utc": "2027-01-01T06:18:53.535349+00:00",
   "servers": {
     "axis0": {
       "status": "ok",
@@ -31,7 +31,7 @@
           "index": "1",
           "uuid": "GPU-442af73e-8628-b195-83b2-7506add343dc",
           "name": "NVIDIA TITAN RTX",
-          "used_mib": 9244,
+          "used_mib": 6754,
           "total_mib": 24576,
           "util_percent": 100,
           "state": "mid",
@@ -43,10 +43,10 @@
               "used_mib": 6560
             },
             {
-              "pid": "3428302",
+              "pid": "3449690",
               "user": "azamm",
               "name": "/home/azamm/miniconda3/envs/lh/bin/python",
-              "used_mib": 2680
+              "used_mib": 1180
             }
           ]
         }
@@ -56,8 +56,8 @@
           "source": "/dev/sdb1",
           "mount": "/data",
           "size_bytes": 19920462254080,
-          "used_bytes": 16114847862784,
-          "avail_bytes": 3605586370560,
+          "used_bytes": 16114866810880,
+          "avail_bytes": 3605567422464,
           "use_percent": "82%",
           "fs_type": "ext4"
         },
@@ -65,8 +65,8 @@
           "source": "/dev/nvme0n1p6",
           "mount": "/home",
           "size_bytes": 155350278144,
-          "used_bytes": 64037699584,
-          "avail_bytes": 83346653184,
+          "used_bytes": 64042319872,
+          "avail_bytes": 83342032896,
           "use_percent": "44%",
           "fs_type": "ext4"
         },
@@ -74,8 +74,8 @@
           "source": "/dev/nvme0n1p2",
           "mount": "/",
           "size_bytes": 75149131776,
-          "used_bytes": 34619002880,
-          "avail_bytes": 36686581760,
+          "used_bytes": 34621517824,
+          "avail_bytes": 36684066816,
           "use_percent": "49%",
           "fs_type": "ext4"
         }
@@ -90,7 +90,7 @@
           "name": "NVIDIA RTX A5000",
           "used_mib": 4154,
           "total_mib": 24564,
-          "util_percent": 99,
+          "util_percent": 98,
           "state": "mid",
           "processes": [
             {
@@ -107,7 +107,7 @@
           "name": "NVIDIA RTX A5000",
           "used_mib": 4154,
           "total_mib": 24564,
-          "util_percent": 100,
+          "util_percent": 99,
           "state": "mid",
           "processes": [
             {
@@ -158,8 +158,8 @@
           "source": "/dev/md0",
           "mount": "/scratch",
           "size_bytes": 9524376285184,
-          "used_bytes": 4984800006144,
-          "avail_bytes": 4059497553920,
+          "used_bytes": 4984931295232,
+          "avail_bytes": 4059366264832,
           "use_percent": "56%",
           "fs_type": "ext4"
         },
@@ -176,8 +176,8 @@
           "source": "/dev/mapper/vg0-root",
           "mount": "/",
           "size_bytes": 67049664512,
-          "used_bytes": 37801078784,
-          "avail_bytes": 25795837952,
+          "used_bytes": 37801635840,
+          "avail_bytes": 25795280896,
           "use_percent": "60%",
           "fs_type": "ext4"
         }
@@ -288,7 +288,35 @@
           ]
         }
       ],
-      "storage": []
+      "storage": [
+        {
+          "source": "/dev/md1",
+          "mount": "/space",
+          "size_bytes": 45897978388480,
+          "used_bytes": 42457021022208,
+          "avail_bytes": 2980116131840,
+          "use_percent": "94%",
+          "fs_type": "ext4"
+        },
+        {
+          "source": "/dev/md0p1",
+          "mount": "/home",
+          "size_bytes": 11429865578496,
+          "used_bytes": 6744827117568,
+          "avail_bytes": 4108928737280,
+          "use_percent": "63%",
+          "fs_type": "ext4"
+        },
+        {
+          "source": "/dev/nvme4n1p3",
+          "mount": "/",
+          "size_bytes": 134145380352,
+          "used_bytes": 41274540032,
+          "avail_bytes": 85982117888,
+          "use_percent": "33%",
+          "fs_type": "ext4"
+        }
+      ]
     },
     "h100-litjan2024": {
       "status": "ok",
@@ -334,7 +362,44 @@
           ]
         }
       ],
-      "storage": []
+      "storage": [
+        {
+          "source": "h100-litjan2024/azamm",
+          "mount": "/home/azamm",
+          "size_bytes": 8685862256640,
+          "used_bytes": 2775229792256,
+          "avail_bytes": 5910632464384,
+          "use_percent": "32%",
+          "fs_type": "zfs"
+        },
+        {
+          "source": "h100-litjan2024/islamm11",
+          "mount": "/home/islamm11",
+          "size_bytes": 6740414562304,
+          "used_bytes": 829782097920,
+          "avail_bytes": 5910632464384,
+          "use_percent": "13%",
+          "fs_type": "zfs"
+        },
+        {
+          "source": "h100-litjan2024/manikm",
+          "mount": "/home/manikm",
+          "size_bytes": 6456772788224,
+          "used_bytes": 546140323840,
+          "avail_bytes": 5910632464384,
+          "use_percent": "9%",
+          "fs_type": "zfs"
+        },
+        {
+          "source": "h100-litjan2024/liangy15",
+          "mount": "/home/liangy15",
+          "size_bytes": 6389985574912,
+          "used_bytes": 479353110528,
+          "avail_bytes": 5910632464384,
+          "use_percent": "8%",
+          "fs_type": "zfs"
+        }
+      ]
     },
     "deeprecon": {
       "status": "ok",
@@ -385,8 +450,8 @@
           "source": "/dev/sda2",
           "mount": "/data",
           "size_bytes": 15670141526016,
-          "used_bytes": 14438305062912,
-          "avail_bytes": 442082631680,
+          "used_bytes": 14438305071104,
+          "avail_bytes": 442082623488,
           "use_percent": "98%",
           "fs_type": "ext4"
         },
@@ -394,7 +459,7 @@
           "source": "/dev/sdb3",
           "mount": "/",
           "size_bytes": 469900591104,
-          "used_bytes": 447796482048,
+          "used_bytes": 447796559872,
           "avail_bytes": 0,
           "use_percent": "100%",
           "fs_type": "ext4"
