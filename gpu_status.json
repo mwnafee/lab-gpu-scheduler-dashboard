@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2027-01-02T00:40:35.438514+00:00",
+  "updated_utc": "2027-01-02T00:41:47.856141+00:00",
   "servers": {
     "axis0": {
       "status": "ok",
@@ -8,32 +8,39 @@
           "index": "0",
           "uuid": "GPU-5edd8cf7-a71e-4a7f-77be-8a5673dbb2f0",
           "name": "NVIDIA TITAN RTX",
-          "used_mib": 1,
+          "used_mib": 1230,
           "total_mib": 24576,
-          "util_percent": 0,
+          "util_percent": 69,
           "state": "free",
-          "processes": []
+          "processes": [
+            {
+              "pid": "177412",
+              "user": "chenk14",
+              "name": "python",
+              "used_mib": 1226
+            }
+          ]
         },
         {
           "index": "1",
           "uuid": "GPU-442af73e-8628-b195-83b2-7506add343dc",
           "name": "NVIDIA TITAN RTX",
-          "used_mib": 21124,
+          "used_mib": 2112,
           "total_mib": 24576,
-          "util_percent": 100,
-          "state": "busy",
+          "util_percent": 68,
+          "state": "free",
           "processes": [
-            {
-              "pid": "142504",
-              "user": "chenk14",
-              "name": "python",
-              "used_mib": 20236
-            },
             {
               "pid": "161634",
               "user": "nafeem",
               "name": "/data/nafeem/miniconda3/envs/monai_nodule/bin/python",
               "used_mib": 884
+            },
+            {
+              "pid": "177413",
+              "user": "chenk14",
+              "name": "python",
+              "used_mib": 1226
             }
           ]
         }
@@ -43,8 +50,8 @@
           "source": "/dev/sdb1",
           "mount": "/data",
           "size_bytes": 19920462254080,
-          "used_bytes": 16154760998912,
-          "avail_bytes": 3565673234432,
+          "used_bytes": 16154888335360,
+          "avail_bytes": 3565545897984,
           "use_percent": "82%",
           "fs_type": "ext4"
         },
@@ -61,8 +68,8 @@
           "source": "/dev/nvme0n1p2",
           "mount": "/",
           "size_bytes": 75149131776,
-          "used_bytes": 34599596032,
-          "avail_bytes": 36705988608,
+          "used_bytes": 34600058880,
+          "avail_bytes": 36705525760,
           "use_percent": "49%",
           "fs_type": "ext4"
         }
@@ -135,8 +142,8 @@
           "source": "/dev/mapper/vg0-root",
           "mount": "/",
           "size_bytes": 67049664512,
-          "used_bytes": 37776236544,
-          "avail_bytes": 25820680192,
+          "used_bytes": 37776510976,
+          "avail_bytes": 25820405760,
           "use_percent": "60%",
           "fs_type": "ext4"
         }
@@ -179,7 +186,7 @@
           "index": "3",
           "uuid": "GPU-815c1e9e-5c3c-ab50-d13a-1999257c8ae3",
           "name": "NVIDIA H100 80GB HBM3",
-          "used_mib": 70433,
+          "used_mib": 70435,
           "total_mib": 81559,
           "util_percent": 100,
           "state": "busy",
@@ -188,7 +195,7 @@
               "pid": "1198310",
               "user": "manikm",
               "name": "VLLM::EngineCore",
-              "used_mib": 70424
+              "used_mib": 70426
             }
           ]
         },
@@ -256,8 +263,8 @@
           "source": "/dev/nvme4n1p3",
           "mount": "/",
           "size_bytes": 134145380352,
-          "used_bytes": 42325704704,
-          "avail_bytes": 84930953216,
+          "used_bytes": 42326257664,
+          "avail_bytes": 84930400256,
           "use_percent": "34%",
           "fs_type": "ext4"
         }
@@ -395,8 +402,8 @@
           "source": "/dev/sda2",
           "mount": "/data",
           "size_bytes": 15670141526016,
-          "used_bytes": 14438286884864,
-          "avail_bytes": 442100809728,
+          "used_bytes": 14438286897152,
+          "avail_bytes": 442100797440,
           "use_percent": "98%",
           "fs_type": "ext4"
         },
@@ -404,7 +411,7 @@
           "source": "/dev/sdb3",
           "mount": "/",
           "size_bytes": 469900591104,
-          "used_bytes": 447762231296,
+          "used_bytes": 447762292736,
           "avail_bytes": 0,
           "use_percent": "100%",
           "fs_type": "ext4"
